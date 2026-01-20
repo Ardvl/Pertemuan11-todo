@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "863561404137",
+    "project_id": "pertemuan11todolist-53ae8",
+    "storage_bucket": "pertemuan11todolist-53ae8.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:863561404137:android:7dd9d84ee960c6c128aa78",
+        "android_client_info": {
+          "package_name": "com.example.pertemuan11todolist"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDuqna6c2j4mV_TbJ4XNsFnM10DAKz6cP4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
